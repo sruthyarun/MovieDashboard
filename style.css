@@ -1,0 +1,177 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    color: #fff;
+    padding: 20px;
+    background-color: #2d2a2a;
+}
+input{
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+    justify-self: center;
+}
+#inputSearch{
+    margin-bottom: 20px;
+    display:flex;
+    align-self: center;
+}
+.headings
+{
+    margin-top:  70px;
+    padding: 30px;
+    text-align: center;
+    color: #dae1e1;
+}
+#rating
+{
+    color: #dad463;
+}
+#imdb
+{
+    font-size: 26px;
+}
+h1
+{
+    margin-top:  30px;
+    text-align: center;
+    color: #dae1e1;
+}
+h2
+{
+    text-align: center;
+    color: #c4eaea;
+}
+p
+{
+    color: #cbcccc;
+   font-style: italic;
+}
+#Perror
+{
+    color: #d9230a;
+   font-style: italic;
+   text-align: center;
+}
+#movieCards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.movieCard {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #3f3c3c;
+    border:none;
+}
+
+.movieCard img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.movieCard button {
+    margin-bottom: 5px;
+    padding: 8px 12px;
+    background-color: #25887e;
+    border: none;
+    height: 40px;
+    width: 80%;
+    border-radius: 15px;
+    color: white;
+    
+}
+.movieCard button:hover
+{
+   background-color: #b1d6d2;
+   color: #085353; 
+}
+
+#watchListContainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+.watchListItem
+{
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #3f3c3c;
+}
+.watchListItem img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.watchListItem button {
+    margin-bottom: 5px;
+    padding: 8px 12px;
+    background-color: #8b2828;
+    border: none;
+    height: 40px;
+    width: 80%;
+    border-radius: 15px;
+    color: white;
+    
+}
+#custom{
+    display:flex;
+    flex-direction: column;
+    gap: 10px;
+    border:none;
+    align-items: center;
+    padding: 8px;
+    margin-top: 20px;
+    width: 150px;
+    height: 50px;
+    color: black;
+    background-color: #648282;
+    border-radius: 10px;
+   
+    font-size: 16px;
+    text-align: center;
+
+}
+#custom:hover
+{
+    background-color: #c1dcd9;
+    color:#25887e
+}
+@media (max-width: 768px) {
+    body{
+       justify-items: center;
+    }
+
+    h2{
+        font-size: 20px;
+    }
+    #movieCards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    #watchListContainer {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    input{
+        width: 120px;
+        height: 10px;
+    }
+   #custom
+   {
+    width: 100px;
+    height: 35px;
+   }
+}
